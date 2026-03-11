@@ -1,1 +1,1 @@
-# Data-structure-25
+#include <stdio.h>Int main(){Int price[5]={50,100,150,200,250};Int key=200,I;For(i=0;i<5;i++){If(price[i]==key){Printf(“Product price %d found at index %d”,key,i);Break;}}Return 0;}OUTPUT Product price 200 found at index 3
